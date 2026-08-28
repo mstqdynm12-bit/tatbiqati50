@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /private/
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://ais-pre-5jqina5j65hwcm7yb6cgpw-311586314932.europe-west2.run.app/sitemap.xml
